@@ -1,0 +1,7 @@
+[package]
+name = "rust_object_utils"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+regex = "1"  # For email validation
